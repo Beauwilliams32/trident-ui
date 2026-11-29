@@ -25,11 +25,11 @@
     <rect x="1207" y="204" width="297" height="110" rx="15" fill="#171b22" stroke="#747b85"/>
   </g>
   <g class="ui">
-    <text x="112" y="230" class="eyebrow" fill="#7250c9">PORTAL</text><text x="112" y="260" class="h" fill="#211943">Calm, paper-light</text><text x="112" y="286" class="small" fill="#5a5668">Manrope · violet / blue</text>
+    <text x="112" y="230" class="eyebrow" fill="#58585d">PORTAL</text><text x="112" y="260" class="h" fill="#1d1d1f">Calm, paper-light</text><text x="112" y="286" class="small" fill="#58585d">Graphite · web palette options</text>
     <text x="335" y="230" class="eyebrow" fill="#d4d8de">POSEIDON</text><text x="335" y="260" class="h" fill="#fff">Image-led, precise</text><text x="335" y="286" class="small" fill="#a2a8b1">Monochrome · photography</text>
     <text x="558" y="230" class="eyebrow" fill="#66e6dc">TRIDENT</text><text x="558" y="260" class="h" fill="#eef9fd">Utility, glass</text><text x="558" y="286" class="small" fill="#9eb5c5">Navy · teal / sky</text>
     <text x="781" y="230" class="eyebrow" fill="#4777bd">LEARNIFY</text><text x="781" y="260" class="h" fill="#14243d">Warm, focused</text><text x="781" y="286" class="small" fill="#52637a">Product-owned theme</text>
-    <text x="1004" y="230" class="eyebrow" fill="#c8d3ff">GAMES</text><text x="1004" y="260" class="h" fill="#f2f4ff">World-specific art</text><text x="1004" y="286" class="small" fill="#aeb4d0">48px action target</text>
+    <text x="1004" y="230" class="eyebrow" fill="#c8d3ff">GAMES</text><text x="1004" y="260" class="h" fill="#f2f4ff">World-specific art</text><text x="1004" y="286" class="small" fill="#aeb4d0">48 CSS px web / 48 pt iOS</text>
     <text x="1227" y="230" class="eyebrow" fill="#dadde4">NATIVE APPS</text><text x="1227" y="260" class="h" fill="#f4f4f5">Platform-first</text><text x="1227" y="286" class="small" fill="#aeb2ba">Safe areas · native sheets</text>
   </g>
   <g filter="url(#shadow)">
@@ -37,12 +37,12 @@
     <rect x="800" y="366" width="728" height="372" rx="24" fill="url(#glass)" stroke="#31526b"/>
   </g>
   <g class="ui">
-    <text x="104" y="408" class="eyebrow" fill="#7053c8">SHARED COMPONENT BEHAVIOR</text>
+    <text x="104" y="408" class="eyebrow" fill="#526072">SHARED BEHAVIOR · NEUTRAL SPECIMEN</text>
     <text x="104" y="443" class="h" fill="#1b2030">Touch actions · navigation · form</text>
-    <rect x="104" y="468" width="202" height="52" rx="13" fill="#6448c7"/><text x="126" y="500" class="body" fill="#fff">Primary action</text><text x="324" y="500" class="small" fill="#656977">44px minimum · visible focus ring</text>
-    <rect x="104" y="538" width="202" height="56" rx="14" fill="#111926"/><text x="126" y="572" class="body" fill="#f4f6f8">Game action</text><text x="324" y="572" class="small" fill="#656977">48px target · press feedback</text>
+    <rect x="104" y="468" width="202" height="52" rx="13" fill="#3b4656"/><text x="126" y="500" class="body" fill="#fff">Primary action</text><text x="324" y="500" class="small" fill="#656977">44 CSS px web / 44 pt iOS · focus</text>
+    <rect x="104" y="538" width="202" height="56" rx="14" fill="#111926"/><text x="126" y="572" class="body" fill="#f4f6f8">Game action</text><text x="324" y="572" class="small" fill="#656977">48 CSS px web / 48 pt iOS · press</text>
     <rect x="104" y="612" width="420" height="58" rx="12" fill="#fff" stroke="#aeb1bc"/><text x="124" y="636" class="small" fill="#737887">EVENT CODE</text><text x="124" y="657" class="body" fill="#252a35">Enter your code</text><rect x="538" y="612" width="202" height="58" rx="12" fill="#eceaf4"/><text x="556" y="636" class="small" fill="#625789">FORM FIELD</text><text x="556" y="657" class="small" fill="#474357">Label + hint + error</text>
-    <rect x="104" y="689" width="636" height="1" fill="#e5e3df"/><text x="104" y="714" class="small" fill="#666975">4px spacing · 160/240/320ms motion · reduced-motion safe</text>
+    <rect x="104" y="689" width="636" height="1" fill="#e5e3df"/><text x="104" y="714" class="small" fill="#666975">4 CSS px web / 4 pt iOS spacing · 160/240/320ms motion · reduced-motion safe</text>
     <text x="832" y="408" class="eyebrow" fill="#6fe2d4">BRAND-SPECIFIC SURFACES</text>
     <text x="832" y="443" class="h" fill="#f2f5f9">Same semantics, authored per product</text>
     <rect x="832" y="468" width="314" height="220" rx="18" fill="#11263a" stroke="#38647b"/>
