@@ -266,17 +266,18 @@ function highContrastBlock(tokens, name, selectors) {
 export const DEFAULT_THEME = 'trident-studio'
 
 /**
- * The shared mobile interaction contract (spec §6.2): touch and focus sizing plus the three
+ * The shared mobile contract: neutral 4px spacing steps plus touch/focus sizing and the three
  * mobile motion durations. It is a contract, not a palette — no brand colour is emitted, so a
- * product surface can adopt the shared interaction behaviour and keep its own identity.
+ * product surface can share layout and interaction scales while keeping its own identity.
  */
 export const MOBILE_CONTRACT_DURATIONS = ['mobile-fast', 'mobile-base', 'mobile-slow']
 
 export function buildMobileContractCss(tokens) {
   return [
     HEADER,
-    '/* @trident/ui — generated mobile interaction contract from tokens.json. */',
+    '/* @trident/ui — generated mobile layout and interaction contract from tokens.json. */',
     ':root {',
+    ...Object.entries(tokens.primitives.space).map(([name, value]) => `  --ui-space-${name}: ${value};`),
     `  --ui-target-touch: ${tokens.component['target-touch']};`,
     `  --ui-target-game: ${tokens.component['target-game']};`,
     `  --ui-focus-width: ${tokens.component['focus-width']};`,
