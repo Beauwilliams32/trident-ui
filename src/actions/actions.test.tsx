@@ -158,9 +158,12 @@ describe('gameControl (spec §6.2 target size, 48px game action)', () => {
   })
 })
 
-describe('generated mobile interaction contract (buildMobileContractCss)', () => {
-  it('exports only the shared touch, focus and mobile motion tokens', () => {
+describe('generated mobile layout and interaction contract (buildMobileContractCss)', () => {
+  it('exports the shared 4px spacing scale, touch, focus and mobile motion tokens', () => {
     const css = buildMobileContractCss(loadTokens())
+    expect(css).toContain('--ui-space-1: 4px;')
+    expect(css).toContain('--ui-space-4: 16px;')
+    expect(css).toContain('--ui-space-1-5: 6px;')
     expect(css).toContain('--ui-target-touch: 44px;')
     expect(css).toContain('--ui-target-game: 48px;')
     expect(css).toContain('--ui-focus-width: 2px;')
